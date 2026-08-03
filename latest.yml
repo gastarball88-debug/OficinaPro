@@ -1,0 +1,9 @@
+version: 1.0.3
+files:
+  - url: OficinaPro_Setup.exe
+    sha512: sLW4z03OlskYQY07aT6gtxbGVYUuqJAkL0/jj2+P/NA307WK1vj+DVqrQHHUJkVVc65BxcOEpopjUkqz9qG4qg==
+    size: 83624172
+    isAdminRightsRequired: true
+path: OficinaPro_Setup.exe
+sha512: sLW4z03OlskYQY07aT6gtxbGVYUuqJAkL0/jj2+P/NA307WK1vj+DVqrQHHUJkVVc65BxcOEpopjUkqz9qG4qg==
+releaseDate: '2026-08-03T17:06:03.304Z'
